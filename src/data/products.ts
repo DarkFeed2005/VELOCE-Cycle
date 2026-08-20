@@ -1,7 +1,3 @@
---- src/data/products.ts (原始)
-
-
-+++ src/data/products.ts (修改后)
 export type Category = "Road" | "Gravel" | "E-Mobility" | "Urban";
 
 export interface Product {
@@ -35,7 +31,7 @@ export const PRODUCTS: Product[] = [
     tagline: "Wind-tunnel aero road, tuned for race day",
     price: 4899,
     image:
-      "https://image.qwenlm.ai/generated-images/194ef5c2-9ab8-4395-b9ad-18550be9ff22/_result.png",
+      "/assets/aeris-sl7.png",
     weight: "7.1 kg",
     drivetrain: "Ultegra Di2 · 12s",
     material: "T1100 carbon",
@@ -64,7 +60,7 @@ export const PRODUCTS: Product[] = [
     price: 3299,
     compareAt: 3650,
     image:
-      "https://image.qwenlm.ai/generated-images/ef8ab200-e2e9-47fc-b21c-fe766f099fa0/_result.png",
+      "/assets/cursus-ti.png",
     weight: "8.4 kg",
     drivetrain: "Rival AXS · 12s",
     material: "3/2.5 titanium",
@@ -91,7 +87,7 @@ export const PRODUCTS: Product[] = [
     tagline: "Carbon gravel rig with 45 mm of clearance",
     price: 2749,
     image:
-      "https://image.qwenlm.ai/generated-images/69abd62f-7869-4a28-8602-c96a75f0c99c/_result.png",
+      "/assets/strata-grx.png",
     weight: "9.2 kg",
     drivetrain: "GRX 810 · 2×11",
     material: "Carbon, 45c",
@@ -119,7 +115,7 @@ export const PRODUCTS: Product[] = [
     tagline: "Bombproof alloy gravel at a fair price",
     price: 1699,
     image:
-      "https://image.qwenlm.ai/generated-images/dfd57cae-df6d-45df-89db-5621e2f6fa85/_result.png",
+      "/assets/cairn-al.png",
     weight: "10.6 kg",
     drivetrain: "Apex 1 · 11s",
     material: "6061 alloy",
@@ -146,7 +142,7 @@ export const PRODUCTS: Product[] = [
     tagline: "Featherweight e-bike with 120 km of range",
     price: 3450,
     image:
-      "https://image.qwenlm.ai/generated-images/d2cdb35c-594b-4f6f-ad47-df92ddcb987f/_result.png",
+      "/assets/volt-urbano.png",
     weight: "18.9 kg",
     drivetrain: "X20 hub · 9s",
     material: "Hydro alloy",
@@ -174,7 +170,7 @@ export const PRODUCTS: Product[] = [
     tagline: "Belt-drive city classic, zero maintenance",
     price: 1180,
     image:
-      "https://image.qwenlm.ai/generated-images/b7a9f576-cf84-4fb4-b7ad-b9a7c985d0af/_result.png",
+      "/assets/metro-3.png",
     weight: "11.8 kg",
     drivetrain: "Alfine 8 + belt",
     material: "Chromoly",

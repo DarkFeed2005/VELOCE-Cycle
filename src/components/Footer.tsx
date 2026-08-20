@@ -1,8 +1,6 @@
---- src/components/Footer.tsx (原始)
+"use client";
 
-
-+++ src/components/Footer.tsx (修改后)
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { ArrowRight, ClockIcon, MailIcon, PinIcon, WheelMark } from "./Icons";
 
 const FLEET_LINKS = [
@@ -24,7 +22,7 @@ export default function Footer() {
   const [subscribed, setSubscribed] = useState(false);
   const [error, setError] = useState(false);
 
-  const submit = (e: React.FormEvent) => {
+  const submit = (e: FormEvent) => {
     e.preventDefault();
     if (!/\S+@\S+\.\S+/.test(email)) {
       setError(true);

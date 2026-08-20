@@ -1,8 +1,6 @@
---- src/components/CartDrawer.tsx (原始)
+"use client";
 
-
-+++ src/components/CartDrawer.tsx (修改后)
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ChangeEvent } from "react";
 import {
   FLAT_SHIPPING,
   FREE_SHIPPING_THRESHOLD,
@@ -125,7 +123,7 @@ export default function CartDrawer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step]);
 
-  const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement>) => {
+  const set = (k: keyof FormState) => (e: ChangeEvent<HTMLInputElement>) => {
     let v = e.target.value;
     if (k === "card") {
       v = v.replace(/\D/g, "").slice(0, 16).replace(/(\d{4})(?=\d)/g, "$1 ");

@@ -1,7 +1,3 @@
---- src/components/Icons.tsx (原始)
-
-
-+++ src/components/Icons.tsx (修改后)
 import type { SVGProps } from "react";
 
 type P = SVGProps<SVGSVGElement>;

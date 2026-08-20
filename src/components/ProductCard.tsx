@@ -1,7 +1,5 @@
---- src/components/ProductCard.tsx (原始)
+"use client";
 
-
-+++ src/components/ProductCard.tsx (修改后)
 import { formatUSD, type Product } from "../data/products";
 import { Reveal } from "../hooks/useReveal";
 import {

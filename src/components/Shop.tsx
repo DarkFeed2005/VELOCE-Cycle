@@ -1,7 +1,5 @@
---- src/components/Shop.tsx (原始)
+"use client";
 
-
-+++ src/components/Shop.tsx (修改后)
 import { CATEGORIES, PRODUCTS, type Category, type Product } from "../data/products";
 import { Reveal } from "../hooks/useReveal";
 import { ChevronDown, CloseIcon, SearchIcon, WheelMark } from "./Icons";

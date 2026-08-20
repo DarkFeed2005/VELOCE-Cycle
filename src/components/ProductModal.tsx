@@ -1,7 +1,5 @@
---- src/components/ProductModal.tsx (原始)
+"use client";
 
-
-+++ src/components/ProductModal.tsx (修改后)
 import { useEffect, useState } from "react";
 import { formatUSD, type Product } from "../data/products";
 import {

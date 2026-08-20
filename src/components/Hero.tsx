@@ -1,12 +1,9 @@
---- src/components/Hero.tsx (原始)
+"use client";
 
-
-+++ src/components/Hero.tsx (修改后)
 import { useCountUp, useReveal } from "../hooks/useReveal";
 import { ArrowRight, LoopIcon, WheelMark } from "./Icons";
 
-const HERO_IMG =
-  "https://image.qwenlm.ai/generated-images/f3ef5250-8aa1-4764-bd2a-32b9a58617d1/_result.png";
+const HERO_IMG = "/assets/hero.png";
 
 function Stat({
   target,

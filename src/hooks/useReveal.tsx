@@ -1,7 +1,5 @@
---- src/hooks/useReveal.tsx (原始)
+"use client";
 
-
-+++ src/hooks/useReveal.tsx (修改后)
 import {
   useEffect,
   useRef,

@@ -1,7 +1,5 @@
---- src/components/Craft.tsx (原始)
+"use client";
 
-
-+++ src/components/Craft.tsx (修改后)
 import { Reveal } from "../hooks/useReveal";
 import {
   ArrowRight,

@@ -1,12 +1,5 @@
---- src/App.tsx (原始)
-export default function App() {
-  return (
-    <div/>
-  );
-}
+"use client";
 
-
-+++ src/App.tsx (修改后)
 import { useEffect, useMemo, useRef, useState } from "react";
 import CartDrawer, { type CartLine } from "./components/CartDrawer";
 import Craft from "./components/Craft";

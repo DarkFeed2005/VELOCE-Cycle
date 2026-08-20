@@ -1,7 +1,5 @@
---- src/components/Header.tsx (原始)
+"use client";
 
-
-+++ src/components/Header.tsx (修改后)
 import { useEffect, useState } from "react";
 import { TICKER_ITEMS } from "../data/products";
 import { CartCrate, WheelMark } from "./Icons";
