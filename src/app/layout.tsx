@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import Script from "next/script";
+import Preloader from "@/components/Preloader";
+import StyledComponentsRegistry from "@/lib/registry";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -80,9 +83,20 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
-        <script dangerouslySetInnerHTML={{ __html: ERROR_REPORT_SCRIPT }} />
-        {children}
+        <Script
+          id="theme-init"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }}
+        />
+        <Script
+          id="err-report"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: ERROR_REPORT_SCRIPT }}
+        />
+        <StyledComponentsRegistry>
+          <Preloader />
+          {children}
+        </StyledComponentsRegistry>
       </body>
     </html>
   );
