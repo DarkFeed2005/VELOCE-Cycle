@@ -29,7 +29,7 @@ export default function App() {
   const [category, setCategory] = useState<Category | "All">("All");
   const [sort, setSort] = useState<SortKey>("featured");
 
-  const [cart, setCart] = useState<CartLine[]>(loadCart);
+  const [cart, setCart] = useState<CartLine[]>([]);
   const [activeProduct, setActiveProduct] = useState<Product | null>(null);
   const [cartOpen, setCartOpen] = useState(false);
   const [justAddedId, setJustAddedId] = useState<string | null>(null);
@@ -38,8 +38,18 @@ export default function App() {
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const addedTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  /* Persist cart */
+  /* Load persisted cart on the client so SSR markup always matches */
   useEffect(() => {
+    setCart(loadCart());
+  }, []);
+
+  /* Persist cart */
+  const hydrated = useRef(false);
+  useEffect(() => {
+    if (!hydrated.current) {
+      hydrated.current = true;
+      return;
+    }
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
     } catch {
