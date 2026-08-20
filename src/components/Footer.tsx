@@ -48,7 +48,7 @@ export default function Footer() {
             </p>
             <div className="mt-6 space-y-3 font-mono text-[11px] uppercase tracking-[0.16em] text-frost/60">
               <p className="flex items-center gap-2.5">
-                <PinIcon className="h-4 w-4 text-signal" /> 2284 NW Spoke St, Portland, OR
+                <PinIcon className="h-4 w-4 text-signal" /> 2284 NW Spoke St, Colombo, Sri Lanka
               </p>
               <p className="flex items-center gap-2.5">
                 <ClockIcon className="h-4 w-4 text-signal" /> Tue–Sat · 10:00–19:00
@@ -136,7 +136,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-wrap items-center justify-between gap-3 border-t border-frost/10 pt-6 font-mono text-[10px] uppercase tracking-[0.18em] text-frost/35">
           <span>© 2026 Veloce Cycle Works</span>
-          <span>Demo storefront · prices in USD</span>
+          <span>Made By KpolitX Team.</span>
           <a href="#top" className="flex items-center gap-2 text-frost/50 transition-colors hover:text-signal">
             Back to top <ArrowRight className="h-3.5 w-3.5 -rotate-90" />
           </a>
