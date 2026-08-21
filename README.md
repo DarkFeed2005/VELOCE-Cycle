@@ -11,6 +11,9 @@
 
 **VELOCE-Cycle** is a high-performance e-commerce platform designed to provide a seamless user experience for customers looking to purchase specialty bicycles. The platform features a modern and responsive design, with a focus on ease of use and navigation.
 
+![VELOCE-Cycle Demo](./Preview/Home.png "Desktop Demo")
+![VELOCE-Cycle Demo](./Preview/parts.png "Desktop Demo")
+
 ### Why VELOCE-Cycle?
 
 * **Unified Workspace:** Streamlines product browsing and purchasing into one solution, making it easy for customers to find and buy their desired bicycle.
